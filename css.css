@@ -1,0 +1,309 @@
+
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+
+body{
+  font-family: 'Poppins', sans-serif;
+  background-color: #0F1115;
+  line-height: 1.6;
+}
+
+header{
+  background: #07043a;
+  color: #ebfab2;
+  padding: 20px;
+  text-align: center;
+}
+
+nav{
+  background: #231f6a;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: #ebfab2;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover{
+  text-decoration: underline;
+}
+
+.hero{
+  padding: 60px 20px;
+  text-align: center;
+  background: #7572b5;
+}
+
+.hero h1{
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.hero p{
+  max-width: 600px;
+  margin: auto;
+  margin-bottom: 20px;
+}
+
+.btn{
+  display: inline-block;
+  background: #241846;
+  color: rgb(255, 252, 194);
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover{
+  background: #98A4FF;
+}
+
+.cards{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+  gap: 20px;
+  padding: 40px 20px;
+}
+
+
+.cards2{
+  display: none;
+}
+.card{
+  background: #1c1c1c;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
+  text-align: center;
+}
+
+.titulo-info{
+  text-align: center;
+  margin-top: 40px;
+  color: #ebfab2;
+}
+
+.card h3{
+  margin-bottom: 10px;
+  color: #6c63ff;
+}
+
+footer{
+  background: #07043a;
+  color: #ebfab2;
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+}
+   
+.card img{
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.toggle-btn{
+  background: #6c63ff;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 1rem;
+}
+
+.toggle-btn:hover{
+  background: #574bdb;
+}
+
+.contenido{
+  margin-top: 15px;
+  display: none;
+}
+
+.card.active .contenido{
+  display: block;
+}
+
+.experiencia{
+  max-width: 900px;
+  margin: auto;
+  padding: 60px 25px;
+}
+
+.exp-item{
+  margin-bottom: 60px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 40px;
+}
+
+.exp-item h2{
+  text-align: center;
+  color: #6c63ff;
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+.exp-item h3{
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 25px;
+  font-size: 1.2rem;
+  font-weight: normal;
+}
+
+.exp-item ul{
+  padding-left: 25px;
+}
+
+.exp-item li{
+  color: #ffffff;
+  text-align: justify;
+  margin-bottom: 12px;
+  line-height: 1.8;
+}
+
+.exp-item a{
+  display: inline-block;
+  margin-top: 20px;
+  color: #6c63ff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.exp-item a:hover{
+  color: #8b84ff;
+  text-decoration: underline;
+}
+
+.card li{
+  color: #ebfab2;
+}
+
+.escuela{
+  padding: 50px 20px;
+}
+
+.escuela{
+  max-width: 900px;
+  margin: 0 auto 60px auto;
+  text-align: center;
+}
+
+
+.escuela h2{
+  color: #6c63ff;
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.escuela h3{
+  margin-top: 20px;
+  margin-bottom: 15px;
+  color: #f5ffb6;
+}
+
+.escuela p{
+  color: #d6d6d6;
+  line-height: 1.8;
+  max-width: 750px;
+  margin: auto;
+}
+
+.escuela a{
+  color: #6c63ff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.escuela a:hover{
+  color: #574bdb;
+  text-decoration: underline;
+}
+
+.escuela img{
+  display: block;
+  width: 100%;
+  max-width: 550px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 25px auto;
+}
+
+h2 {
+  text-align: center;
+  margin-top: 40px;
+  color: #50268a;
+}
+
+.contacto{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.contact-card{
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+}
+
+.contact-card img{
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 5px solid #6c63ff;
+}
+
+.contact-card h2{
+  color: #6c63ff;
+  margin-bottom: 15px;
+}
+
+.contact-card p{
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.contact-links{
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.contact-links a{
+  background: #6c63ff;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.contact-links a:hover{
+  background: #574bdb;
+  transform: scale(1.05);
+}

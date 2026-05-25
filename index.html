@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyecto final</title>
+  <link rel="stylesheet" href="css.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <h1>Presentación</h1>
+    <p>Trayectoria profecional y educativa</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="Habilidades.html">Habilidades</a>
+    <a href="Experiencia laboral.html">Experiencia laboral</a>
+    <a href="Educacion.html">Educación</a>
+    <a href="Contacto.html">Contacto</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Saludos</h1>
+    <p>Soy una persona orientada al aprendizaje y la resolución de problemas, con experiencia en soporte, diseño web, mantenimiento, análisis 
+      y gestión documental. A lo largo de mi trayectoria profesional he desarrollado habilidades en herramientas de software y gestión de 
+      proyectos y tiempos, trabajo en equipo, resolución de problemas y servicio al usuario. En el ámbito educativo, cuento con formación 
+      técnica y teórica en tecnologías de la información y comunicación. Actualmente busco continuar desarrollándome profesionalmente, a
+      portando compromiso, adaptabilidad y disposición para seguir aprendiendo.</p>
+      <a href="#" class="btn" id="mostrarCards">Comenzar</a>
+  </section>
+
+  <section class="cards2">
+    <h2 class="titulo-info">información</h2>
+    <div class="cards">
+    <div class="card">
+      <h3>Sobre mi</h3>
+      <p>Nombre: Ximena Mercedes Suasti de Jesus.</p>
+      <br>
+      <p>Tengo 24 años, estudio actualmente en la Universidad Autonoma de Querétaro la carrera de licenciatura en informatica. Planeo especializarme en ciencia de datos</p>
+    </div>
+
+    <div class="card">
+      <h3>Mis gustos</h3>
+      <p>Me gustan las esteticas de internet, videojuegos, los animales, manualidades, lectura y escritura creativa. Mis generos preferidos son el terror y la fantasia. Tambien me gusta aprender cosas sobre tecnologia constantemente, especialmente si puedo aplicarlas en mi vida diaria</p>
+    </div>
+
+    <div class="card">
+      <h3>Mis objetivos</h3>
+      <p>Busco enrriquecer mis conocimientos y habilidades en tecnologias de la información, asi como encontrar lugares o roles que me permitan aumentar mis habilidades tecnicas o desarrollar proyectos de mejora</p>
+    </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Proyecto final | Suasti de Jesus Ximena Mercedes</p>
+  </footer>
+
+<script> //boton
+
+const boton = document.getElementById("mostrarCards");
+const cards = document.querySelector(".cards2");
+
+boton.addEventListener("click", function(event){
+
+  event.preventDefault();
+
+  cards.style.display = "grid";
+
+});
+
+</script>
+
+</body>
+</html>

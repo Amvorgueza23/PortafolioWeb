@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Habilidades</title>
+  <link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+  <header>
+    <h1>Mis Habilidades</h1>
+    <p>Trayectoria profecional y educativa</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="Habilidades.html">Habilidades</a>
+    <a href="Experiencia laboral.html">Experiencia laboral</a>
+    <a href="Educacion.html">Educación</a>
+    <a href="Contacto.html">Contacto</a>
+  </nav>
+
+<section class="cards">
+
+  <div class="card">
+    <img src="Conocimiento.jpg" alt="Conocimientos">
+
+    <button class="toggle-btn">
+      Mis conocimientos
+    </button>
+
+    <div class="contenido">
+      <p>
+        Experiencia en soporte técnico, mantenimiento de equipos,
+        instalación de software, redes básicas y herramientas de oficina.
+      </p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="habilidadesblandas.jpg" alt="Habilidades blandas">
+
+    <button class="toggle-btn">
+      Mis habilidades blandas
+    </button>
+
+    <div class="contenido">
+      <p>
+        Comunicación, empatía, resolución de problemas,
+        adaptabilidad y trabajo en equipo.
+      </p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="inf1.jpg" alt="Habilidades técnicas">
+
+    <button class="toggle-btn">
+      Mis habilidades técnicas
+    </button>
+
+    <div class="contenido">
+      <p>
+        HTML, CSS, soporte TI, sistemas operativos,
+        ciberseguridad básica y mantenimiento preventivo.
+      </p>
+    </div>
+  </div>
+
+</section>
+
+<script> //Botones para desplegar contenido de cards
+  const botones = document.querySelectorAll(".toggle-btn");
+
+  botones.forEach(boton => {
+    boton.addEventListener("click", () => {
+      boton.parentElement.classList.toggle("active");
+    });
+  });
+</script>
+
+  <footer>
+    <p>© 2026 Proyecto final | Suasti de Jesus Ximena Mercedes</p>
+  </footer>
+
+</body>
+</html>
